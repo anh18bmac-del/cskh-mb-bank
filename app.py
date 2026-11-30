@@ -25,7 +25,7 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 545426"
-MAU_CHU_DAO = "#00BFFF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+MAU_CHU_DAO = "#6699FF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
@@ -57,8 +57,8 @@ st.markdown(f"""
 <style>
 :root {{
   --nhan: {MAU_CHU_DAO}; --chu-tren-nhan: {MAU_CHU};
-  --nen: #FF6600; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
-  --chu: #FFFFFF; --chu-phu: #55575d; --chu-mo: #74767c;
+  --nen: #6699FF; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
+  --chu: #111111; --chu-phu: #55575d; --chu-mo: #74767c;
   --cong: cubic-bezier(.22,1,.36,1);
 }}
 .stApp {{ background: var(--nen); }}
