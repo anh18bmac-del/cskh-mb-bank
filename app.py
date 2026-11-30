@@ -25,7 +25,7 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 545426"
-MAU_CHU_DAO = "#0000FF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+MAU_CHU_DAO = "#7077FF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
@@ -45,10 +45,10 @@ def mau_chu_tren(mau_nen):
     return "#ffffff" if (1.05 / (l + 0.05)) >= ((l + 0.05) / 0.05) else "#111214"
 
 
-assert mau_chu_tren("#0F6E5C") == "#ffffff" and mau_chu_tren("#F5C542") == "#111214"
+assert mau_chu_tren("#EA4D2C") == "#ffffff" and mau_chu_tren("#F5C542") == "#111214"
 
 if not re.fullmatch(r"#[0-9A-Fa-f]{6}", MAU_CHU_DAO):  # mã màu gõ sai thì dùng màu mặc định
-    MAU_CHU_DAO = "#0F6E5C"
+    MAU_CHU_DAO = "#F650A0"
 CO_LOGO = bool(LOGO) and (THU_MUC / LOGO).is_file()
 CHU_DAI_DIEN = html.escape(TEN_CONG_TY.strip()[:1].upper() or "?")
 MAU_CHU = mau_chu_tren(MAU_CHU_DAO)
