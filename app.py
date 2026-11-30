@@ -15,17 +15,17 @@ from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
 TEN_CONG_TY = "MB BANK"
-TEN_BOT = " MB BANK"
+TEN_BOT = "MB BANK "
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là MB BANK, trợ lý AI của MB BANK . Mình giải đáp về lỗi giao dịch, gửi tiết kiệm, các lỗi liên quan, cách liên hệ, lãi suất "
+LOI_CHAO = "Chào bạn, mình là MB BANK, trợ lý AI của MB BANK. Mình giải đáp về lỗi giao dịch, các vấn đề phát sinh liên quan, lãi suất, gửi tiết kiệm."
 CAU_HOI_GOI_Y = [
-    "Tôi gửi tiền tiết kiệm có kỳ hạn nhận được bao nhiêu lãi suất",
-    "Tôi không chuyển khoản được?",
+    "Lỗi giao dịch chuyển khoản chưa nhận được tiền thì xử lý như thế nào?",
     "Giao dịch có mất phí không ?",
+    "Gửi tiết kiệm có kỳ hạn lãi suất bao nhiêu?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 545426"
-MAU_CHU_DAO = "#7077FF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+MAU_CHU_DAO = "#00BFFF"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
 LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
@@ -45,10 +45,10 @@ def mau_chu_tren(mau_nen):
     return "#ffffff" if (1.05 / (l + 0.05)) >= ((l + 0.05) / 0.05) else "#111214"
 
 
-assert mau_chu_tren("#87CEFA") == "#ffffff" and mau_chu_tren("#FF1D1D") == "#111214"
+assert mau_chu_tren("#0F6E5C") == "#ffffff" and mau_chu_tren("#F5C542") == "#111214"
 
 if not re.fullmatch(r"#[0-9A-Fa-f]{6}", MAU_CHU_DAO):  # mã màu gõ sai thì dùng màu mặc định
-    MAU_CHU_DAO = "#FFFFFF"
+    MAU_CHU_DAO = "#0F6E5C"
 CO_LOGO = bool(LOGO) and (THU_MUC / LOGO).is_file()
 CHU_DAI_DIEN = html.escape(TEN_CONG_TY.strip()[:1].upper() or "?")
 MAU_CHU = mau_chu_tren(MAU_CHU_DAO)
@@ -57,8 +57,8 @@ st.markdown(f"""
 <style>
 :root {{
   --nhan: {MAU_CHU_DAO}; --chu-tren-nhan: {MAU_CHU};
-  --nen: #f4f4f5; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
-  --chu: #17181a; --chu-phu: #55575d; --chu-mo: #74767c;
+  --nen: #FF6600; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
+  --chu: #FFFFFF; --chu-phu: #55575d; --chu-mo: #74767c;
   --cong: cubic-bezier(.22,1,.36,1);
 }}
 .stApp {{ background: var(--nen); }}
