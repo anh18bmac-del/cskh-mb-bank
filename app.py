@@ -45,10 +45,10 @@ def mau_chu_tren(mau_nen):
     return "#ffffff" if (1.05 / (l + 0.05)) >= ((l + 0.05) / 0.05) else "#111214"
 
 
-assert mau_chu_tren("#EA4D2C") == "#5650OE" and mau_chu_tren("#F5C542") == "#111214"
+assert mau_chu_tren("#87CEFA") == "#ffffff" and mau_chu_tren("#FF1D1D") == "#111214"
 
 if not re.fullmatch(r"#[0-9A-Fa-f]{6}", MAU_CHU_DAO):  # mã màu gõ sai thì dùng màu mặc định
-    MAU_CHU_DAO = "#F650A0"
+    MAU_CHU_DAO = "#FFFFFF"
 CO_LOGO = bool(LOGO) and (THU_MUC / LOGO).is_file()
 CHU_DAI_DIEN = html.escape(TEN_CONG_TY.strip()[:1].upper() or "?")
 MAU_CHU = mau_chu_tren(MAU_CHU_DAO)
