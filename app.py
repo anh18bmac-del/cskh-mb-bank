@@ -57,7 +57,7 @@ st.markdown(f"""
 <style>
 :root {{
   --nhan: {MAU_CHU_DAO}; --chu-tren-nhan: {MAU_CHU};
-  --nen: #6699FF; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
+  --nen: #6699CC; --the: #ffffff; --bong-bot: #ececee; --duong: rgba(17,18,20,.08);
   --chu: #111111; --chu-phu: #55575d; --chu-mo: #74767c;
   --cong: cubic-bezier(.22,1,.36,1);
 }}
