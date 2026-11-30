@@ -45,7 +45,7 @@ def mau_chu_tren(mau_nen):
     return "#ffffff" if (1.05 / (l + 0.05)) >= ((l + 0.05) / 0.05) else "#111214"
 
 
-assert mau_chu_tren("#EA4D2C") == "#ffffff" and mau_chu_tren("#F5C542") == "#111214"
+assert mau_chu_tren("#EA4D2C") == "#5650OE" and mau_chu_tren("#F5C542") == "#111214"
 
 if not re.fullmatch(r"#[0-9A-Fa-f]{6}", MAU_CHU_DAO):  # mã màu gõ sai thì dùng màu mặc định
     MAU_CHU_DAO = "#F650A0"
